@@ -29,11 +29,19 @@ I enjoy building software that solves real problems, contributing to open source
 
 ## 🛠️ Open Source
 
+### DropSauce (Android)
+
+Merged contributor to **DropSauce** (5 merged PRs).
+
+- Resolved core edge cases, crash risks, resource leaks, and data races ([#172](https://github.com/HuzaifaKhalid1311/DropSauce/pull/172))
+- Fixed extension index resolution (`index_v2` from `repo.json`) and Keiyoushi protobuf index handling ([#170](https://github.com/HuzaifaKhalid1311/DropSauce/pull/170))
+- Refactored large codebase files for maintainability, fixed plurals/RTL layout & lint issues, and added Android Lint SARIF CI reporting ([#116](https://github.com/HuzaifaKhalid1311/DropSauce/pull/116), [#114](https://github.com/HuzaifaKhalid1311/DropSauce/pull/114), [#112](https://github.com/HuzaifaKhalid1311/DropSauce/pull/112))
+
 ### Kotatsu (Android)
 
 Merged contributor to **Kotatsu**.
 
-- Fixed Android 12+ `ForegroundServiceStartNotAllowedException`
+- Fixed Android 12+ `ForegroundServiceStartNotAllowedException` ([#1426](https://github.com/KotatsuApp/Kotatsu/pull/1426))
 - Improved WorkManager scheduling for better background task reliability
 - Collaborated with maintainers to merge the production fix
 
@@ -55,12 +63,13 @@ Merged contributor to **Kotatsu**.
 
 Explore my pinned repositories below 👇
 
-- 🎮 **SuperTicTacToe** — Multiplayer Tic Tac Toe with AI
-- 🤝 **Kotatsu** — Android open-source contribution
-- 📚 **DSA** *(coming soon)*
-- 🐧 **Dotfiles** *(coming soon)*
-- 🤖 **AI Projects** *(coming soon)*
+- 🕯️ **[echoes](https://github.com/VardanRattan/echoes)** — Minecraft Fabric mod (Java 25) that gives worlds memory via tiered ghost replays
+- 🪶 **[shayar](https://github.com/VardanRattan/shayar)** — Arch + Hyprland rice, Material You design tokens & dotfiles suite
+- 🐧 **[azal-grub-theme](https://github.com/VardanRattan/azal-grub-theme)** — Calm, dark, ink-wash inspired GRUB bootloader theme
+- 🎮 **[supertictactoe](https://github.com/VardanRattan/supertictactoe)** — Strategic 9-board Tic Tac Toe with phase-based Minimax AI (Next.js)
+- 🎯 **[mcq](https://github.com/VardanRattan/mcq)** — Local Wayland/Hyprland corner-dot assistant using dual Ollama vision/text models
+- 📡 **[gesture-media-controller](https://github.com/VardanRattan/gesture-media-controller)** — ESP32 + MPU6050 Bluetooth LE gesture media remote (C++)
 
 ---
 
-> *"Build things. Break things. Learn why they work."*
+> _"Build things. Break things. Learn why they work."_
