@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+<title>Echoes</title>
+<style>@media(prefers-reduced-motion:no-preference){#ghost{animation:float 3s ease-in-out infinite alternate}}@keyframes float{to{transform:translateY(-9px)}}</style>
+<rect width="300" height="200" fill="#172540"/>
+<circle cx="230" cy="48" r="26" fill="#ffdb8c"/>
+<path fill="#385577" d="M0 78h24V65h20V45h29v21h16v15h23v16h55V85h45V64h25V51h37v23h26v70H0z"/>
+<path fill="#172540" d="M0 84h38v17h35v11h41v21h84v-27h26V90h49V79h27v121H0z"/>
+<path fill="#7fbbbb" d="M0 84h38v5H0zm38 17h35v5H38zm35 11h41v4H73zm125-6h26v4h-26zm26-16h49v5h-49zm49-11h27v5h-27z"/>
+<path fill="#fff5da" d="M18 24h4v4h-4zm84 18h4v4h-4zm90-24h3v3h-3zm79 12h4v4h-4zM59 9l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+<ellipse cx="150" cy="130" rx="36" ry="4" fill="#518692"/>
+<g id="ghost">
+<path fill="#a4eee2" d="M128 43h8v-8h28v8h8v8h7v63h-10v-9h-12v12h-13v-12h-12v9h-11V51h7z"/>
+<path fill="#ecfff8" d="M128 43h8v-8h28v8h-28v8h-7v44h-8V51h7z"/>
+<path fill="#172540" d="M134 62h8v13h-8zm24 0h8v13h-8z"/>
+<path fill="#77e2df" d="M96 89h6v6h-6zm93-34h5v5h-5zm8 33h8v8h-8zm-87-28h4v4h-4z"/>
+</g>
+<text x="150" y="181" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="41" fill="#fff5da">Echoes</text>
+</svg>

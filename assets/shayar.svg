@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+<title>Shayar</title>
+<style>@media(prefers-reduced-motion:no-preference){#palette{animation:tint 6s ease-in-out infinite alternate}}@keyframes tint{to{fill:#fda46b}}</style>
+<rect width="300" height="200" fill="#bcd9f5"/>
+<rect x="48" y="25" width="214" height="113" rx="9" fill="#172033"/>
+<rect x="42" y="19" width="214" height="113" rx="9" stroke="#172033" stroke-width="3" fill="#fff9e9"/>
+<path stroke="#172033" stroke-width="3" d="M42 40h214"/>
+<circle cx="56" cy="30" r="4" fill="#fa573e"/><circle cx="69" cy="30" r="4" fill="#edab27"/><circle cx="82" cy="30" r="4" fill="#498362"/>
+<rect x="51" y="48" width="119" height="76" rx="4" fill="#172540"/>
+<rect x="178" y="48" width="70" height="76" rx="4" fill="#172540"/>
+<g id="palette" fill="#9ce5cf">
+<circle cx="135" cy="76" r="17"/>
+<path d="M52 116l31-39 25 27 10-10 28 22z"/>
+<circle cx="214" cy="69" r="13"/>
+<rect x="189" y="93" width="48" height="5" rx="2"/>
+</g>
+<path fill="#46718c" d="M52 116l20-17 17 9 21-22 19 19 18-17 22 28z"/>
+<path stroke="#fff9e9" stroke-width="4" d="M189 106h30"/>
+<text x="150" y="181" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="41" fill="#172033">Shayar</text>
+</svg>

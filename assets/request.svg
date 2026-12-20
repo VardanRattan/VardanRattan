@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 145" width="960" height="145">
+<title>Following an HTTP request from a browser through a proxy to a Go service</title>
+<style>
+@media(prefers-reduced-motion:no-preference){#packet{animation:route 6s ease-in-out infinite}}
+@keyframes route{0%,100%{transform:translateX(-140px)}23%,27%,73%,77%{transform:translateX(170px)}48%,52%{transform:translateX(480px)}}
+</style>
+<rect width="960" height="145" fill="#172540"/>
+<path stroke="#8ab2c7" stroke-width="3" stroke-dasharray="8 8" d="M170 49H790"/>
+<circle id="packet" cx="310" cy="49" r="10" fill="#ffd277"/>
+<g stroke="#172540" stroke-width="3">
+<rect x="127" y="20" width="86" height="59" rx="6" fill="#bcd9f5"/>
+<path d="M127 38h86m-77-9h6m4 0h6m4 0h6m2 18-12 11 12 10m12-21 12 11-12 10" fill="none"/>
+<circle cx="480" cy="49" r="34" fill="#9ce5cf"/>
+<path d="M460 41h39l-10-9m11 25h-39l10 9" stroke-width="4" fill="none"/>
+<rect x="750" y="19" width="80" height="30" rx="6" fill="#ffa371"/>
+<rect x="750" y="49" width="80" height="30" rx="6" fill="#ffa371"/>
+<path stroke-width="5" d="M760 34h8m7 0h8m12 0h24m-59 30h8m7 0h8m12 0h24"/>
+</g>
+<g font-family="monospace" font-weight="bold" font-size="29" fill="#fff9e9" text-anchor="middle">
+<text x="170" y="119">Browser</text><text x="480" y="119">Proxy</text><text x="790" y="119">Go service</text>
+</g>
+</svg>
