@@ -1,75 +1,29 @@
-# Hi, I'm Vardan 👋
+# Hi, I'm Vardan Rattan 👋
 
-> Computer Science student at **Lovely Professional University (LPU)**.
-> Passionate about Linux, systems programming, AI/ML, cybersecurity, and open source.
+I'm a computer science student at Lovely Professional University in Punjab. I use Arch Linux with Hyprland and contribute to Android apps.
 
-I enjoy building software that solves real problems, contributing to open source, and understanding how things work under the hood—from operating systems to modern web applications.
+I got curious about servers when I used my GitHub Student Developer Pack credits to put NovelShovel on Azure. I enjoyed connecting the domain and getting the service online. Now I want to be able to trace a request from the browser all the way to the process serving it.
 
----
+I'm learning **Go**, writing **Bash** scripts, and practising data structures and algorithms in **C++**.
 
-<h2 align="center">📊 GitHub</h2>
+[LinkedIn](https://www.linkedin.com/in/vardan-rattan-55004830a/) · [Email](mailto:rattanvardan@gmail.com)
 
-<p align="center">
-  <a href="https://gitfut.com/VardanRattan">
-    <img src="https://gitfut.com/VardanRattan.png?country=IN" width="25%" alt="GitFut Card">
-  </a>
-</p>
+## Open source
 
----
+**DropSauce** · Five merged pull requests
 
-## 🌱 Currently
+I fixed how the app [finds and parses extension indexes](https://github.com/HuzaifaKhalid1311/DropSauce/pull/170) and [handled edge cases in the reader](https://github.com/HuzaifaKhalid1311/DropSauce/pull/172), including a possible crash when trimming an empty page queue.
 
-- 🐧 Daily driving **Arch Linux + Hyprland**
-- 📚 Learning **Data Structures & Algorithms (C++)**
-- 🤖 Exploring **AI/ML, CUDA & LLMs**
-- 🔐 Learning **Cybersecurity & Linux Internals**
-- ❤️ Looking to contribute to impactful open-source projects
+I also [split up three large Kotlin files](https://github.com/HuzaifaKhalid1311/DropSauce/pull/116), [fixed plural translations and right-to-left layouts](https://github.com/HuzaifaKhalid1311/DropSauce/pull/114), and [added Android Lint reporting to CI](https://github.com/HuzaifaKhalid1311/DropSauce/pull/112).
 
----
+**Kotatsu** · [Merged pull request #1426](https://github.com/KotatsuApp/Kotatsu/pull/1426)
 
-## 🛠️ Open Source
+To address a foreground service crash on Android 12+, I updated four WorkManager tasks to request expedited execution and fall back to regular scheduling when the quota runs out.
 
-### DropSauce (Android)
+## Selected projects
 
-Merged contributor to **DropSauce** (5 merged PRs).
-
-- Resolved core edge cases, crash risks, resource leaks, and data races ([#172](https://github.com/HuzaifaKhalid1311/DropSauce/pull/172))
-- Fixed extension index resolution (`index_v2` from `repo.json`) and Keiyoushi protobuf index handling ([#170](https://github.com/HuzaifaKhalid1311/DropSauce/pull/170))
-- Refactored large codebase files for maintainability, fixed plurals/RTL layout & lint issues, and added Android Lint SARIF CI reporting ([#116](https://github.com/HuzaifaKhalid1311/DropSauce/pull/116), [#114](https://github.com/HuzaifaKhalid1311/DropSauce/pull/114), [#112](https://github.com/HuzaifaKhalid1311/DropSauce/pull/112))
-
-### Kotatsu (Android)
-
-Merged contributor to **Kotatsu**.
-
-- Fixed Android 12+ `ForegroundServiceStartNotAllowedException` ([#1426](https://github.com/KotatsuApp/Kotatsu/pull/1426))
-- Improved WorkManager scheduling for better background task reliability
-- Collaborated with maintainers to merge the production fix
-
----
-
-## 🚀 Tech
-
-**Languages**
-
-`C++` • `Java` • `Python` • `TypeScript` • `JavaScript`
-
-**Frameworks & Tools**
-
-`React` • `Next.js` • `Node.js` • `PostgreSQL` • `Firebase` • `Docker` • `Git` • `Linux`
-
----
-
-## 📌 Featured Projects
-
-Explore my pinned repositories below 👇
-
-- 🕯️ **[echoes](https://github.com/VardanRattan/echoes)** — Minecraft Fabric mod (Java 25) that gives worlds memory via tiered ghost replays
-- 🪶 **[shayar](https://github.com/VardanRattan/shayar)** — Arch + Hyprland rice, Material You design tokens & dotfiles suite
-- 🐧 **[azal-grub-theme](https://github.com/VardanRattan/azal-grub-theme)** — Calm, dark, ink-wash inspired GRUB bootloader theme
-- 🎮 **[supertictactoe](https://github.com/VardanRattan/supertictactoe)** — Strategic 9-board Tic Tac Toe with phase-based Minimax AI (Next.js)
-- 🎯 **[mcq](https://github.com/VardanRattan/mcq)** — Local Wayland/Hyprland corner-dot assistant using dual Ollama vision/text models
-- 📡 **[gesture-media-controller](https://github.com/VardanRattan/gesture-media-controller)** — ESP32 + MPU6050 Bluetooth LE gesture media remote (C++)
-
----
-
-> _"Build things. Break things. Learn why they work."_
+| Project | What it does |
+| --- | --- |
+| [Echoes](https://github.com/VardanRattan/echoes) · Java, Fabric | Gives a Minecraft world a memory. Return to the site of a death or a boss fight and you might see a ghost replay of what happened there. |
+| [Shayar](https://github.com/VardanRattan/shayar) · Linux, Hyprland | Change the wallpaper and the desktop follows. A shared colour palette updates the terminal, status bar and lock screen. |
+| [Gesture Media Controller](https://github.com/VardanRattan/gesture-media-controller) · C++, ESP32 | A Bluetooth remote you can tilt to skip tracks or shake to pause the music. |
